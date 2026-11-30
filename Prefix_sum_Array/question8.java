@@ -4,18 +4,17 @@ package Prefix_sum_Array;
 // in this question we have to check whether the sum of the two subarrays are equal. If yes then return true and if not then return false.
 public class question8 {
     public static boolean canSplit(int[] nums){
-        int total = 0;
+        int right = 0;
         for (int i : nums) {
-            total += i;
+            right += i;
         }
         int left = 0;
         for (int i = 0; i < nums.length; i++) {
             left += nums[i];
-            int right = total - left;
+            right -= nums[i];
             if (left == right) {
                 return true;
             }
-
         }
         return false;
     }
