@@ -4,7 +4,7 @@ import java.util.*;
 
 public class Question1 {
 
-    // This is the leetcode question number 1394 in which we have to find the number which has frequency in the array equal to its value.
+    // This is the leetcode question number 1394 in which we have to find the largest number which has frequency in the array equal to its value.
 
     public static int lucky_number(int[] nums){
         int[] hash = new int[501];
