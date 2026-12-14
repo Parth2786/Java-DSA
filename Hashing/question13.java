@@ -10,7 +10,7 @@ public class question13 {
             hash[nums[i]]++;
         }
         int[] ans = new int[2];
-        for (int i = 0; i < nums.length; i++) {
+        for (int i = 0; i <= nums.length; i++) {
             if (hash[i] == 2){
                 ans[0] = i;
             }
@@ -23,7 +23,7 @@ public class question13 {
 
 
     public static void main(String[] args) {
-        int[] nums = {1,2,2,4};
+        int[] nums = {1,1};
         int[] ans = find_error(nums);
         for (int i : ans) {
             System.out.print(i + " ");
