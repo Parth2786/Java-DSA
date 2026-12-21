@@ -26,13 +26,13 @@ class custom_stack {
         System.out.println("Element Inserted.");
     }
 
-    public int pop(){
+    public void pop(){
         if (isEmpty()) {
             throw new IllegalStateException("Stack is Empty Cannot Pop.");
         }
         int popped = arr[top];
         top--;
-        return popped;
+        System.out.println("Element Popped : " + popped);
     }
     public boolean isFull(){
         return top == size - 1;
@@ -40,8 +40,33 @@ class custom_stack {
     public boolean isEmpty(){
         return top == -1;
     }
+    public int peek(){
+        if(isEmpty()){
+            throw new IllegalStateException("Stack is Empty No Peak Element.");
+        }
+        return arr[top];
+    }
+
+    public void display(){
+        for (int i = top; i >= 0; i--) {
+            System.out.print(arr[i] + " ");
+        }
+        System.out.println();
+    }
 
     public static void main(String[] args) {
-        
+        custom_stack stack = new custom_stack(5);
+        stack.push(10);
+        stack.push(20);
+        stack.push(30);
+        stack.push(40);
+        stack.push(50);
+
+        stack.display();
+
+        System.out.println(stack.peek());
+        stack.pop();
+        stack.display();
+
     }
 }
