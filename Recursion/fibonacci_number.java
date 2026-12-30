@@ -8,6 +8,6 @@ public class fibonacci_number {
         if (n < 2) {
             return n;
         }
-        return fibonacci_number(n - 1) + fibonacci_number(n - 2);
+        return fibonacci_number(n - 1) + fibonacci_number(n - 2); 
     }
 }
